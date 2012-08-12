@@ -1,5 +1,5 @@
 ## [PureMVC](http://puremvc.github.com/) [Python](https://github.com/PureMVC/puremvc-python-standard-framework/wiki) Demo: Employee Admin
-This demo illustrates techniques for performing routine maintenance operations in a PureMVC-based application using wxPython view components.
+This demo illustrates techniques for performing routine maintenance operations in a PureMVC-based application using [wxWidgets](http://en.wikipedia.org/wiki/WxWidgets) view components.
 
 * [Discussion](http://forums.puremvc.org/index.php?topic=341.0)
 
