@@ -3,11 +3,11 @@ This demo illustrates techniques for performing routine maintenance operations i
 
 * [Discussion](http://forums.puremvc.org/index.php?topic=341.0)
 
-## Status
-Production - [Version 1.0](https://github.com/PureMVC/puremvc-python-demo-wxpython-employeeadmin/blob/master/version.txt)
-
 ## Screenshot
 ![PureMVC Python Demo: Employee Admin](http://puremvc.org/pages/images/screenshots/PureMVC-Shot-Python-EmployeeAdmin.png)
+
+## Status
+Production - [Version 1.0](https://github.com/PureMVC/puremvc-python-demo-wxpython-employeeadmin/blob/master/version.txt)
 
 ## Platforms / Technologies
 * [wxPython](http://en.wikipedia.org/wiki/WxPython)
