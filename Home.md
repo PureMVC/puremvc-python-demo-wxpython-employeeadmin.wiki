@@ -11,7 +11,7 @@ Production - [Version 1.0](https://github.com/PureMVC/puremvc-python-demo-wxpyth
 
 ## Platforms / Technologies
 * [wxPython](http://en.wikipedia.org/wiki/WxPython)
-* [Python](http://en.wikipedia.org/wiki/Python_(programming_language\))
+* [Python](https://en.wikipedia.org/wiki/Python_(programming_language))
 
 ## License
 * PureMVC Python Demo - Employee Admin (Ported) - Copyright © 2008 Toby de Havilland
